@@ -39,7 +39,3 @@ It’s maybe the oldest known virus. It is usually linked to another file and se
 To protect your machine, never download malicious software from the Internet. We advise you to download software from official sources.
 
 You can also use an antivirus and run it to check if your computer has been infected. 
-
-Welcome to the FacebookHacker wiki!
-
-We launched a great project, [http://Fbpassworder.com](http://Fbpassworder.com) it's an awesome way to prank your friends, it an online hacking simulator, it looks like you are hacking somebody password
