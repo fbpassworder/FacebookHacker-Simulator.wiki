@@ -1,6 +1,6 @@
 We have recently launched a new powerful project at Fbpassworder.com; it’s an online Facebook hacking simulator that you can use for free and in order to understand how the software used by cybercriminals across the globe looks like.
 
-It looks so real, that even a Facebook password hacker will be surprised! It is undoubtedly the best way to prank your friends and family! 
+It looks so real, that even a [Facebook password hacker](http://fbpassworder.com) will be surprised! It is undoubtedly the best way to prank your friends and family! 
 
 **Why do people hack Facebook passwords?**
 
